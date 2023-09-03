@@ -32,23 +32,10 @@ Fornece recursos para consultar o status de transações PIX.
 
 Envia notificações em tempo real para as partes envolvidas em uma transação PIX.
 
-
-
 **Histórico de Transações**:
 
 Mantém um registro completo das transações PIX para fins de reconciliação e auditoria.
 
-**Cadastro e Gerenciamento de Clientes**:
-
-Inclusão, edição e exclusão de clientes.
-Histórico de compras por cliente.
-Opção de fidelidade ou programas de recompensa.
-
-**Relatórios e Análises**:
-
-Relatórios de vendas por período, vendedor ou categoria.
-Análise de lucratividade.
-Previsões de demanda baseadas em históricos de venda.
 
 **Interface de Usuário**:
 
