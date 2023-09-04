@@ -2,7 +2,6 @@
 A API de Pagamentos PIX é uma solução inovadora e eficiente para facilitar transações financeiras instantâneas no ambiente digital. Desenvolvida com tecnologia de ponta, ela permite que empresas e desenvolvedores integrem pagamentos PIX em seus aplicativos e sistemas de forma simplificada e segura. Este sumário executivo destaca os principais aspectos da API de Pagamentos PIX e como ela pode beneficiar os negócios.
 
 
-
 ## Objetivo do Projeto
 Obter uma API PIX tem como objetivo principal a capacidade de integrar pagamentos instantâneos em aplicativos, sites e sistemas de uma empresa. O PIX é um sistema de pagamento brasileiro que permite transferências de dinheiro em tempo real, 24 horas por dia, 7 dias por semana. Ao obter e implementar uma API PIX, uma empresa busca alcançar vários objetivos importantes:
 
@@ -99,12 +98,6 @@ Plataformas como Trello ou Jira para gerenciamento de tarefas e acompanhamento d
 
 Encorajamento da participação ativa dos usuários (neste caso, outros estudantes, instrutores) para testar e fornecer feedback sobre o sistema em desenvolvimento.
 Esta metodologia ágil permite uma abordagem flexível e adaptativa, garantindo que os alunos estejam constantemente alinhados com os objetivos do projeto e possam responder rapidamente a mudanças e novos requisitos.
-
-## Avaliação e Participação dos Alunos
-
-Os alunos serão incentivados a participar ativamente da discussão, propondo melhorias, identificando desafios e sugerindo soluções.
-A avaliação será baseada na qualidade das contribuições, engajamento nas discussões e colaboração no desenvolvimento do projeto.
-Atribuição de notas será transparente, considerando a participação individual e em grupo.
 
 ## Cronograma Proposto
 
