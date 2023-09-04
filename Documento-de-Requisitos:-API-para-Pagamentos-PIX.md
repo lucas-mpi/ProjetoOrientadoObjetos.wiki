@@ -12,7 +12,7 @@ O sistema proposto visa otimizar o processo de transferência de valores, vendas
 
 ### 2.1 Iniciar uma Transação PIX
 
-- **Descrição:**: A API deve permitir que os usuários iniciem uma transação PIX.
+- **Descrição:** A API deve permitir que os usuários iniciem uma transação PIX.
 
 - **Requisitos:** 
 - **RF01**: Os usuários devem fornecer informações de pagamento, como chave PIX, valor e descrição.
@@ -21,9 +21,9 @@ O sistema proposto visa otimizar o processo de transferência de valores, vendas
 
 ### 2.2 Confirmar uma Transação PIX
 
-- **Descrição:**: A API deve permitir que os usuários confirmem uma transação PIX.
+- **Descrição:** A API deve permitir que os usuários confirmem uma transação PIX.
 
-- **Requisitos:**:
+- **Requisitos:**
 - **RF04**: Os usuários devem fornecer o identificador único da transação.
 - **RF05**: A API deve verificar a validade da transação.
 - **RF06**: A API deve confirmar a transação PIX.
@@ -32,7 +32,7 @@ O sistema proposto visa otimizar o processo de transferência de valores, vendas
 ### 2.3 Consultar o Status de uma Transação PIX
 - **Descrição:** A API deve permitir que os usuários consultem o status de uma transação PIX.
 
-- **Requisitos:** O sistema deve permitir a criação de um carrinho de compras.
+- **Requisitos:**
 - **RF07**: Os usuários devem fornecer o identificador único da transação.
 - **RF08**: A API deve retornar o status atual da transação (pendente, concluída, cancelada, etc.).
 
