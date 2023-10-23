@@ -3,10 +3,12 @@ A análise é uma etapa crucial no desenvolvimento da "API Para pagamentos PIX".
 ## Lista de Requisitos
 
 Este é um documento que enumera todos os requisitos do sistema. Para que o projeto seja considerado concluído, todos esses requisitos devem ser atendidos. No contexto do nosso sistema, alguns requisitos poderiam incluir:
-- Iniciar uma transação PIX.
-- Confirmar uma transação PIX.
-- Consultar o status de uma transação.
-- Gerenciar chaves PIX.
+- Registro de solicitações;
+- Iniciar um atendimento;
+- Finalizar um atendimento;
+- Deixar um atendimento em espera;
+- Incluir comentários sobre o atendimento.
+
 
 ## Diagrama de Casos de Uso
 
@@ -21,11 +23,11 @@ Uma representação visual da interface do usuário. Ele fornece uma visão de c
 O Diagrama de Classes é uma representação visual das classes em um sistema e suas relações. Ele é uma ferramenta essencial em OOP (Programação Orientada a Objetos) para visualizar a estrutura do sistema. A descrição a seguir pode ser usada como base para criar o diagrama usando uma ferramenta de modelagem UML:
 
 - **Classe Pessoa**: 
-  - Propriedades: Nome (string), Idade (int). 
-  - Métodos: ImprimirDados().
-- **Classe Conta**: 
-  - Propriedades: Nome (string), Preco (decimal), NumeroDaConta(int). 
-  - Métodos: CalcularTotal().
+  - Propriedades: ClienteID (int), Nome (string), Email (string). 
+  - Métodos: CadastrarPessoa().
+- **Classe Atendimento**: 
+  - Propriedades: AtendimentoID (int), Assunto (string), Cliente (Pessoa), Posicao (int). 
+  - Métodos: CadastrarAtendimento().
 ... [e assim por diante para as outras classes e suas propriedades/métodos]
 
 **Relações sugeridas**: A classe Pessoa pode ser uma superclasse, com Aluno e Funcionario como subclasses, se houver características comuns entre elas.
