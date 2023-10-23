@@ -1,4 +1,4 @@
-A análise é uma etapa crucial no desenvolvimento da "API Para pagamentos PIX". Durante essa fase, o escopo e os requisitos do projeto são claramente definidos para garantir que todas as necessidades sejam atendidas. Aqui estão alguns dos principais artefatos e resultados que podem ser derivados durante a análise:
+A análise é uma etapa crucial no desenvolvimento do Sistema de Atendimentos. Durante essa fase, o escopo e os requisitos do projeto são claramente definidos para garantir que todas as necessidades sejam atendidas. Aqui estão alguns dos principais artefatos e resultados que podem ser derivados durante a análise:
 
 ## Lista de Requisitos
 
