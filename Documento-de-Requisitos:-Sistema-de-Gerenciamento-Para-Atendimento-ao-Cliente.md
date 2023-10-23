@@ -44,15 +44,12 @@ O sistema proposto busca otimizar a eficiência operacional, melhorar a satisfa�
 -**RF10**: O sistema deve permitir que o usuário encerre um ticket a qualquer momento.
 
 
-
-
-
 ## 3. Requisitos Não Funcionais
 
 ### 3.1 Usabilidade
 
 - **RNF01**: O sistema deve possuir uma interface intuitiva e responsiva.
-- **RNF02**: O sistema deve permitir uma busca rápida de transações por nome ou chave.
+- **RNF02**: O sistema deve permitir uma busca rápida de tickets por código de identificação ou e-mail.
 
 ### 3.2 Performance
 
@@ -65,9 +62,9 @@ O sistema proposto busca otimizar a eficiência operacional, melhorar a satisfa�
 
 ### 3.4 Integração
 
-- **RNF07**: O sistema deve permitir integração com sistemas de pagamento online.
+- **RNF07**: O sistema deve permitir integração com sistemas online.
 - **RNF08**: O sistema deve oferecer APIs para integração com outros sistemas ou plataformas.
 
 ## 4. Conclusão
 
-Este documento de requisitos serve como base para o desenvolvimento da API para Pagamentos PIX. Ele fornece uma visão clara das funcionalidades esperadas e dos padrões de qualidade que o sistema deve atender.
+Este documento de requisitos serve como base para o desenvolvimento do sistema de atendimento ao cliente. Ele fornece uma visão clara das funcionalidades esperadas e dos padrões de qualidade que o sistema deve atender.
