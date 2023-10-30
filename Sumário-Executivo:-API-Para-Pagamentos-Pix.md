@@ -17,7 +17,7 @@ Para que o projeto seja considerado concluído, todos esses requisitos devem ser
 
 **Finalizar um atendimento;**
 
-**Deixar um atendimento em espera;**:
+**Deixar um atendimento em espera;**
 
 **Incluir comentários sobre o atendimento.**
 
