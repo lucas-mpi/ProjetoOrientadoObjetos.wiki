@@ -24,27 +24,35 @@ O sistema proposto busca otimizar a eficiência operacional, melhorar a satisfa�
 - **Descrição:** O sistema deve permitir a visualização de solicitações do usuário.
 
 - **Requisitos:**
-- **RF04**: Os usuário deve estar previamente cadastrado ou fornecer o identificador da solicitação.
+- **RF04**: O usuário deve fornecer o identificador da solicitação.
 - **RF05**: O sistema deve buscar o histórico de solicitações do usuário.
 - **RF06**: O sistema deve retornar o status atual da solicitação (pendente, em análise, aguardando resposta ou concluída).
 
-
-### 2.3 Gerenciar atendimentos
-- **Descrição:** O sistema deve permitir que os usuários que fornecerão suporte gerencie as solicitações de clientes.
+### 2.3 Criar usuários para atendimento
+- **Descrição:** O sistema deve permitir que sejam criados novos usuários de suporte para atender solicitações.
 
 - **Requisitos:**
-- **RF07**: O usuário do suporte poderá iniciar um atendimento correspondente a sua categoria.
-- **RF08**: O usuário do suporte poderá finalizar um atendimento.
-- **RF09**: O usuário do suporte poderá deixar um atendimento em espera.
-- **RF10**: O usuário do suporte poderá incluir comentários sobre um atendimento.
-- **RF11**: O usuário do suporte poderá visualizar outros atendimentos já finalizados.
+- **RF07**: Um novo usuário pode ser criado informando o nome completo, setor que trabalha (técnico, financeiro e ouvidoria), telefone e e-mail.
+- **RF08**: O usuário pode ser editado.
+- **RF09**: O usuário pode ser excluído.
+- **RF10**: O usuário pode ser desativado.
+
+### 2.4 Gerenciar atendimentos
+- **Descrição:** O sistema deve permitir que os usuários do suporte gerenciem as solicitações de clientes.
+
+- **Requisitos:**
+- **RF11**: O usuário do suporte poderá iniciar um atendimento correspondente a sua categoria.
+- **RF12**: O usuário do suporte poderá deixar um atendimento em espera.
+- **RF13**: O usuário do suporte poderá incluir comentários sobre um atendimento.
+- **RF14**: O usuário do suporte poderá finalizar um atendimento.
+- **RF15**: O usuário do suporte poderá visualizar outros atendimentos já finalizados.
 
 ## 3. Requisitos Não Funcionais
 
 ### 3.1 Usabilidade
 
 - **RNF01**: O sistema deve possuir uma interface intuitiva e responsiva.
-- **RNF02**: O sistema deve permitir uma busca rápida de tickets por código de identificação ou e-mail.
+- **RNF02**: O sistema deve permitir uma busca rápida de solicitações por código de identificação ou e-mail.
 
 ### 3.2 Performance
 
