@@ -26,49 +26,40 @@ O sistema proposto busca otimizar a eficiência operacional, melhorar a satisfa�
 - **Requisitos:**
 - **RF04**: Os usuário deve estar previamente cadastrado ou fornecer o identificador da solicitação.
 - **RF05**: O sistema deve buscar o histórico de solicitações do usuário.
-- **RF06**: O sistema deve fornecer um meio para cópia da solicitação, como envio por e-mail ou impressão.
-- **RF07**: O sistema deve retornar o status atual da solicitação (pendente, concluída, cancelada, etc.).
+- **RF06**: O sistema deve retornar o status atual da solicitação (pendente, em análise, aguardando resposta ou concluída).
 
 
 ### 2.3 Gerenciar atendimentos
 - **Descrição:** O sistema deve permitir que os usuários que fornecerão suporte gerencie as solicitações de clientes.
 
 - **Requisitos:**
-- **RF08**: O usuário suporte poderá iniciar um atendimento correspondente a sua categoria.
-- **RF09**: O usuário suporte poderá finalizar um atendimento.
-- **RF10**: O usuário do suporte poderá deixar um atendimento em espera.
-- **RF11**: O usuário do suporte poderá incluir comentários sobre um atendimento.
-- **RF12**: O usuário do suporte poderá visualizar outros atendimentos já finalizados.
+- **RF07**: O usuário do suporte poderá iniciar um atendimento correspondente a sua categoria.
+- **RF08**: O usuário do suporte poderá finalizar um atendimento.
+- **RF09**: O usuário do suporte poderá deixar um atendimento em espera.
+- **RF10**: O usuário do suporte poderá incluir comentários sobre um atendimento.
+- **RF11**: O usuário do suporte poderá visualizar outros atendimentos já finalizados.
 
-## 3. Regras de Negócio
+## 3. Requisitos Não Funcionais
 
 ### 3.1 Usabilidade
 
 - **RNF01**: O sistema deve possuir uma interface intuitiva e responsiva.
-- **RNF02**: O sistema deve permitir uma busca rápida de tickets por código de identificação ou e-mail
-
-
-## 4. Requisitos Não Funcionais
-
-### 4.1 Usabilidade
-
-- **RNF01**: O sistema deve possuir uma interface intuitiva e responsiva.
 - **RNF02**: O sistema deve permitir uma busca rápida de tickets por código de identificação ou e-mail.
 
-### 4.2 Performance
+### 3.2 Performance
 
 - **RNF03**: O sistema deve responder rapidamente às solicitações dos usuários, sem atrasos perceptíveis.
 
-### 4.3 Segurança
+### 3.3 Segurança
 
 - **RNF05**: O sistema deve possuir mecanismos de autenticação e autorização.
 - **RNF06**: Os dados sensíveis, como informações de pagamento, devem ser criptografados.
 
-### 4.4 Integração
+### 3.4 Integração
 
 - **RNF07**: O sistema deve permitir integração com sistemas online.
 - **RNF08**: O sistema deve oferecer APIs para integração com outros sistemas ou plataformas.
 
-## 5. Conclusão
+## 4. Conclusão
 
 Este documento de requisitos serve como base para o desenvolvimento do sistema de atendimento ao cliente. Ele fornece uma visão clara das funcionalidades esperadas e dos padrões de qualidade que o sistema deve atender.
