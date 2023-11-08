@@ -17,7 +17,7 @@ O sistema proposto busca otimizar a eficiência operacional, melhorar a satisfa�
 - **Requisitos:** 
 - **RF01**: O usuário deve fornecer informações como nome, opção de contato e categoria da solicitação.
 - **RF02**: O sistema deve alocar a solicitação na fila com base o assunto informado.
-- **RF03**: O sistema deve retornar um identificador da posição do usuário na fila.
+- **RF03**: O sistema deve retornar um código identificador do atendimento.
 
 ### 2.2 Visualização de solicitações
 
