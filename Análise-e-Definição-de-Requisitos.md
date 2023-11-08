@@ -3,7 +3,7 @@ A análise é uma etapa crucial no desenvolvimento do Sistema de Atendimentos. D
 ## Lista de Requisitos
 
 Este é um documento que enumera todos os requisitos do sistema. Para que o projeto seja considerado concluído, todos esses requisitos devem ser atendidos. No contexto do nosso sistema, alguns requisitos poderiam incluir:
-- Registro de solicitações;
+- Registro de solicitações por categoria;
 - Iniciar um atendimento;
 - Finalizar um atendimento;
 - Deixar um atendimento em espera;
